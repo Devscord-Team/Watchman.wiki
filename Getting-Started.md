@@ -1,5 +1,13 @@
 # Jak uruchomić bota?
 
+
+Poniższa strona jest instrukcją uruchomienia bota na własnym hostingu (np. na własnym PC), co daje możliwość samodzielnej ingerencji w kod i dostosowanie bota do własnych preferencji.
+
+**Jeśli jednak zależy Ci jedynie na skorzystaniu z domyślnego bota na swoim serwerze Discord, użyj tego linku:**
+[Zaproszenie Bota na własny serwer](https://discordapp.com/api/oauth2/authorize?client_id=636274997786312723&permissions=2147483127&scope=bot)
+
+***
+
 ## Potrzebne narzędzia:
 
 * .NET Core 3.0
