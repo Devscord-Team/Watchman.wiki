@@ -1,4 +1,4 @@
-# Jak uruchomić bota?
+# Pierwsze uruchomienie
 
 
 Poniższa strona jest instrukcją uruchomienia bota na własnym hostingu (np. na własnym PC), co daje możliwość samodzielnej ingerencji w kod i dostosowanie bota do własnych preferencji.
