@@ -18,5 +18,9 @@ Instrukcję uruchamiania bota lokalnie znajdziesz tutaj [Wiki - Pierwsze uruchom
      - Podaj link do swojego githuba (lub innego repozytorium które jest twoim portfolio)
  - Czekaj na prywatną wiadomość od jednego z programistów
  
- ### Jak mogę pomóc w rozwoju bota, bez dołączania do zespołu? 
+### Jak mogę pomóc w rozwoju bota, bez dołączania do zespołu? 
 Coming coon...
+
+### Nad czym aktualnie pracujemy?
+Nasze trello jest publiczne - jeśli chcesz, możesz dokładnie zobaczyć nad czym pracujemy i co mamy w planach
+Aby się dowiedzieć, kliknij w [Trello Watchmana](https://trello.com/b/xpN9bYtR/watchman)
