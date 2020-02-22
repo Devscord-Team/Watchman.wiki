@@ -1,9 +1,6 @@
 ### W jaki sposób mogę uruchomić bota na swoim komputerze?
 Jeśli chcesz samodzielnie hostować bota, to zapoznaj się z instrukcją w naszym [Wiki - Jak uruchomić bota](https://github.com/Devscord-Team/Watchman/wiki/Jak-uruchomi%C4%87-bota%3F).
 
-### Gdzie można spotkać Watchmana?
-Jeśli chcesz przyjrzeć się działaniu Watchmana z zewnątrz, wejdź na na serwer **Devscord** [ZAPROSZENIE](https://discord.gg/TZfg68D) i zobacz jak funkcjonuje w naturalnym środowisku.
-
 ### Jak mogę dodać Watchmana do mojego serwera?
 Kliknij w [ZAPROSZENIE BOTA](https://discordapp.com/api/oauth2/authorize?client_id=636274997786312723&permissions=2147483127&scope=bot) i wybierz z listy te uprawnienia, które chcesz żeby posiadał Watchman na twoim serwerze.
 
