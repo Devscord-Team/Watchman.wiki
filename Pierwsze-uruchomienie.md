@@ -10,7 +10,7 @@ Poniższa strona jest instrukcją uruchomienia bota na własnym hostingu (np. na
 
 ## Potrzebne narzędzia:
 
-* .NET Core 3.0
+* .NET Core 3.1
 * Lokalna baza MongoDB
 
 ## Przygotowanie bota do uruchomienia
